@@ -13,13 +13,7 @@
       "pct_change": 1.6
     }
   },
-  "crypto": {
-    "mcap_usd": 2036214463327.029,
-    "btc_dominance": 58.570975674783796,
-    "mcap_change_24h": -4.392156821180324,
-    "btc_price_usd": 59391.0,
-    "btc_change_24h": -0.6323078925372578
-  },
+  "crypto": null,
   "fear_greed": {
     "value": 11,
     "classification": "Extreme Fear"
