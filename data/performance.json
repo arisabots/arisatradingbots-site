@@ -2511,6 +2511,10 @@
     {
       "time": "2026-12-01T11:38:37.866717Z",
       "cumulative_pnl": -858.91
+    },
+    {
+      "time": "2026-12-01T12:32:05.053433Z",
+      "cumulative_pnl": -849.05
     }
   ],
   "bots": [
@@ -2519,15 +2523,15 @@
       "brand": "Aurika Trading",
       "instrument_name": "Gold",
       "symbol_display": "XAU / USD",
-      "total_trades": 95,
-      "wins": 36,
+      "total_trades": 96,
+      "wins": 37,
       "losses": 59,
-      "win_rate": 37.89473684210527,
-      "gross_profit": 562.93,
+      "win_rate": 38.54166666666667,
+      "gross_profit": 572.79,
       "gross_loss": -517.66,
-      "profit_factor": 1.09,
-      "avg_hold_minutes": 37.7,
-      "total_pnl": 45.27
+      "profit_factor": 1.11,
+      "avg_hold_minutes": 37.5,
+      "total_pnl": 55.13
     },
     {
       "bot": "NAZIM",
@@ -2650,6 +2654,6 @@
       "total_pnl": -468.93
     }
   ],
-  "fleet_total_pnl": -858.91,
-  "fleet_total_trades": 628
+  "fleet_total_pnl": -849.05,
+  "fleet_total_trades": 629
 }
