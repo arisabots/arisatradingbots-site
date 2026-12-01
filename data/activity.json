@@ -1,5 +1,15 @@
 [
   {
+    "bot": "AURIKA",
+    "brand": "Aurika Trading",
+    "instrument_name": "Gold",
+    "symbol_display": "XAU / USD",
+    "side": "LONG",
+    "pnl_pct": 0.27,
+    "pnl_usd": 9.86,
+    "exit_time": "2026-12-01T12:32:05.053433Z"
+  },
+  {
     "bot": "SPENCER",
     "brand": "Spencer Trading",
     "instrument_name": "S&P 500",
@@ -188,15 +198,5 @@
     "pnl_pct": -1.2,
     "pnl_usd": -6.13,
     "exit_time": "2026-11-27T04:35:41.120559Z"
-  },
-  {
-    "bot": "NAZIM",
-    "brand": "Nazim Trading",
-    "instrument_name": "Nasdaq 100",
-    "symbol_display": "NAS100",
-    "side": "SHORT",
-    "pnl_pct": -1.52,
-    "pnl_usd": -20.05,
-    "exit_time": "2026-11-27T02:30:49.816484Z"
   }
 ]
