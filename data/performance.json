@@ -2515,6 +2515,10 @@
     {
       "time": "2026-12-01T17:34:21.777256Z",
       "cumulative_pnl": -876.38
+    },
+    {
+      "time": "2026-12-01T19:49:46.301358Z",
+      "cumulative_pnl": -896.68
     }
   ],
   "bots": [
@@ -2538,15 +2542,15 @@
       "brand": "Nazim Trading",
       "instrument_name": "Nasdaq 100",
       "symbol_display": "NAS100",
-      "total_trades": 90,
+      "total_trades": 91,
       "wins": 43,
-      "losses": 47,
-      "win_rate": 47.77777777777778,
+      "losses": 48,
+      "win_rate": 47.25274725274725,
       "gross_profit": 420.93,
-      "gross_loss": -528.93,
-      "profit_factor": 0.8,
-      "avg_hold_minutes": 2.0,
-      "total_pnl": -108.0
+      "gross_loss": -549.23,
+      "profit_factor": 0.77,
+      "avg_hold_minutes": 15.6,
+      "total_pnl": -128.3
     },
     {
       "bot": "OLIVIA",
@@ -2654,6 +2658,6 @@
       "total_pnl": -468.93
     }
   ],
-  "fleet_total_pnl": -876.38,
-  "fleet_total_trades": 629
+  "fleet_total_pnl": -896.68,
+  "fleet_total_trades": 630
 }
