@@ -1,5 +1,15 @@
 [
   {
+    "bot": "SILVERSMITH",
+    "brand": "Silversmith Trading",
+    "instrument_name": "Silver",
+    "symbol_display": "XAG / USD",
+    "side": "SHORT",
+    "pnl_pct": -0.77,
+    "pnl_usd": -5.12,
+    "exit_time": "2026-12-02T13:39:49.945416Z"
+  },
+  {
     "bot": "AURIKA",
     "brand": "Aurika Trading",
     "instrument_name": "Gold",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.2,
     "pnl_usd": 1.34,
     "exit_time": "2026-11-30T06:19:20.899527Z"
-  },
-  {
-    "bot": "SILVERSMITH",
-    "brand": "Silversmith Trading",
-    "instrument_name": "Silver",
-    "symbol_display": "XAG / USD",
-    "side": "SHORT",
-    "pnl_pct": 0.82,
-    "pnl_usd": 5.53,
-    "exit_time": "2026-11-30T01:17:56.560988Z"
   }
 ]
