@@ -1,5 +1,15 @@
 [
   {
+    "bot": "SOLOMON",
+    "brand": "Solomon Trading",
+    "instrument_name": "Soybean",
+    "symbol_display": "SOYBN",
+    "side": "LONG",
+    "pnl_pct": 0.6,
+    "pnl_usd": 15.79,
+    "exit_time": "2026-12-02T10:31:13.122889Z"
+  },
+  {
     "bot": "OLIVIA",
     "brand": "Olivia Trading",
     "instrument_name": "Crude Oil",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.19,
     "pnl_usd": 4.9,
     "exit_time": "2026-11-27T15:32:46.070959Z"
-  },
-  {
-    "bot": "RUSSELL",
-    "brand": "Russell Trading",
-    "instrument_name": "Russell 2000",
-    "symbol_display": "US2000",
-    "side": "SHORT",
-    "pnl_pct": 0.28,
-    "pnl_usd": 7.49,
-    "exit_time": "2026-11-27T15:24:16.948983Z"
   }
 ]
