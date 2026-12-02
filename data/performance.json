@@ -2519,6 +2519,10 @@
     {
       "time": "2026-12-02T09:15:46.503228Z",
       "cumulative_pnl": -890.21
+    },
+    {
+      "time": "2026-12-02T10:31:13.122889Z",
+      "cumulative_pnl": -874.42
     }
   ],
   "bots": [
@@ -2602,15 +2606,15 @@
       "brand": "Solomon Trading",
       "instrument_name": "Soybean",
       "symbol_display": "SOYBN",
-      "total_trades": 36,
-      "wins": 22,
+      "total_trades": 37,
+      "wins": 23,
       "losses": 14,
-      "win_rate": 61.111111111111114,
-      "gross_profit": 316.24,
+      "win_rate": 62.16216216216216,
+      "gross_profit": 332.03,
       "gross_loss": -592.3,
-      "profit_factor": 0.53,
-      "avg_hold_minutes": 3712.0,
-      "total_pnl": -276.06
+      "profit_factor": 0.56,
+      "avg_hold_minutes": 3690.8,
+      "total_pnl": -260.27
     },
     {
       "bot": "SPENCER",
@@ -2658,6 +2662,6 @@
       "total_pnl": -468.93
     }
   ],
-  "fleet_total_pnl": -890.21,
-  "fleet_total_trades": 630
+  "fleet_total_pnl": -874.42,
+  "fleet_total_trades": 631
 }
