@@ -5,6 +5,16 @@
     "instrument_name": "Silver",
     "symbol_display": "XAG / USD",
     "side": "SHORT",
+    "pnl_pct": 0.44,
+    "pnl_usd": 2.95,
+    "exit_time": "2026-12-02T15:06:18.374486Z"
+  },
+  {
+    "bot": "SILVERSMITH",
+    "brand": "Silversmith Trading",
+    "instrument_name": "Silver",
+    "symbol_display": "XAG / USD",
+    "side": "SHORT",
     "pnl_pct": -0.77,
     "pnl_usd": -5.12,
     "exit_time": "2026-12-02T13:39:49.945416Z"
@@ -188,15 +198,5 @@
     "pnl_pct": 0.2,
     "pnl_usd": 1.91,
     "exit_time": "2026-11-30T10:27:11.569387Z"
-  },
-  {
-    "bot": "SILVERSMITH",
-    "brand": "Silversmith Trading",
-    "instrument_name": "Silver",
-    "symbol_display": "XAG / USD",
-    "side": "SHORT",
-    "pnl_pct": 0.2,
-    "pnl_usd": 1.34,
-    "exit_time": "2026-11-30T06:19:20.899527Z"
   }
 ]
