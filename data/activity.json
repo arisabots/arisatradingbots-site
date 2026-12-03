@@ -5,6 +5,26 @@
     "instrument_name": "Gold",
     "symbol_display": "XAU / USD",
     "side": "LONG",
+    "pnl_pct": -0.16,
+    "pnl_usd": -6.13,
+    "exit_time": "2026-12-03T16:13:06.839280Z"
+  },
+  {
+    "bot": "OLIVIA",
+    "brand": "Olivia Trading",
+    "instrument_name": "Crude Oil",
+    "symbol_display": "WTI / USD",
+    "side": "SHORT",
+    "pnl_pct": 0.06,
+    "pnl_usd": 0.57,
+    "exit_time": "2026-12-03T16:12:56.861889Z"
+  },
+  {
+    "bot": "AURIKA",
+    "brand": "Aurika Trading",
+    "instrument_name": "Gold",
+    "symbol_display": "XAU / USD",
+    "side": "LONG",
     "pnl_pct": 0.32,
     "pnl_usd": 11.95,
     "exit_time": "2026-12-03T14:34:50.625129Z"
@@ -178,25 +198,5 @@
     "pnl_pct": -0.83,
     "pnl_usd": -7.95,
     "exit_time": "2026-12-01T14:05:54.851404Z"
-  },
-  {
-    "bot": "AURIKA",
-    "brand": "Aurika Trading",
-    "instrument_name": "Gold",
-    "symbol_display": "XAU / USD",
-    "side": "LONG",
-    "pnl_pct": 0.27,
-    "pnl_usd": 9.86,
-    "exit_time": "2026-12-01T12:32:05.053433Z"
-  },
-  {
-    "bot": "SPENCER",
-    "brand": "Spencer Trading",
-    "instrument_name": "S&P 500",
-    "symbol_display": "SPX500",
-    "side": "SHORT",
-    "pnl_pct": -1.2,
-    "pnl_usd": -6.16,
-    "exit_time": "2026-12-01T11:38:37.866717Z"
   }
 ]
