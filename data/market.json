@@ -14,11 +14,11 @@
     }
   },
   "crypto": {
-    "mcap_usd": 1975187751024.704,
-    "btc_dominance": 57.013288244926066,
-    "mcap_change_24h": -7.647861487187583,
-    "btc_price_usd": 56051.0,
-    "btc_change_24h": -6.671283341143178
+    "mcap_usd": 1978959397040.4731,
+    "btc_dominance": 56.97136765467242,
+    "mcap_change_24h": -7.969553000275144,
+    "btc_price_usd": 56157.0,
+    "btc_change_24h": -6.806100074846194
   },
   "fear_greed": {
     "value": 13,
