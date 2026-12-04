@@ -1,5 +1,15 @@
 [
   {
+    "bot": "SPIKE",
+    "brand": "Spike Trading",
+    "instrument_name": "Dow Jones",
+    "symbol_display": "US30",
+    "side": "SHORT",
+    "pnl_pct": 0.25,
+    "pnl_usd": 3.92,
+    "exit_time": "2026-12-04T14:54:31.646648Z"
+  },
+  {
     "bot": "SILVERSMITH",
     "brand": "Silversmith Trading",
     "instrument_name": "Silver",
@@ -188,15 +198,5 @@
     "pnl_pct": -0.77,
     "pnl_usd": -5.12,
     "exit_time": "2026-12-02T13:39:49.945416Z"
-  },
-  {
-    "bot": "AURIKA",
-    "brand": "Aurika Trading",
-    "instrument_name": "Gold",
-    "symbol_display": "XAU / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.15,
-    "pnl_usd": -5.61,
-    "exit_time": "2026-12-02T13:15:33.293319Z"
   }
 ]
