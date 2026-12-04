@@ -2515,6 +2515,10 @@
     {
       "time": "2026-12-03T19:02:19.709373Z",
       "cumulative_pnl": -780.02
+    },
+    {
+      "time": "2026-12-04T07:10:31.839791Z",
+      "cumulative_pnl": -771.29
     }
   ],
   "bots": [
@@ -2568,15 +2572,15 @@
       "brand": "Russell Trading",
       "instrument_name": "Russell 2000",
       "symbol_display": "US2000",
-      "total_trades": 59,
-      "wins": 38,
+      "total_trades": 60,
+      "wins": 39,
       "losses": 21,
-      "win_rate": 64.40677966101694,
-      "gross_profit": 606.01,
+      "win_rate": 65.0,
+      "gross_profit": 614.74,
       "gross_loss": -689.98,
-      "profit_factor": 0.88,
-      "avg_hold_minutes": 1774.7,
-      "total_pnl": -83.97
+      "profit_factor": 0.89,
+      "avg_hold_minutes": 1760.8,
+      "total_pnl": -75.24
     },
     {
       "bot": "SILVERSMITH",
@@ -2654,6 +2658,6 @@
       "total_pnl": -468.93
     }
   ],
-  "fleet_total_pnl": -780.02,
-  "fleet_total_trades": 629
+  "fleet_total_pnl": -771.29,
+  "fleet_total_trades": 630
 }
