@@ -2527,6 +2527,14 @@
     {
       "time": "2026-12-06T23:19:57.967639Z",
       "cumulative_pnl": -718.22
+    },
+    {
+      "time": "2026-12-07T07:45:31.509976Z",
+      "cumulative_pnl": -707.7
+    },
+    {
+      "time": "2026-12-07T07:54:43.312038Z",
+      "cumulative_pnl": -706.46
     }
   ],
   "bots": [
@@ -2565,30 +2573,30 @@
       "brand": "Olivia Trading",
       "instrument_name": "Crude Oil",
       "symbol_display": "WTI / USD",
-      "total_trades": 91,
-      "wins": 67,
+      "total_trades": 92,
+      "wins": 68,
       "losses": 24,
-      "win_rate": 73.62637362637363,
-      "gross_profit": 227.7,
+      "win_rate": 73.91304347826086,
+      "gross_profit": 228.94,
       "gross_loss": -171.04,
-      "profit_factor": 1.33,
-      "avg_hold_minutes": 73.0,
-      "total_pnl": 56.66
+      "profit_factor": 1.34,
+      "avg_hold_minutes": 72.7,
+      "total_pnl": 57.9
     },
     {
       "bot": "RUSSELL",
       "brand": "Russell Trading",
       "instrument_name": "Russell 2000",
       "symbol_display": "US2000",
-      "total_trades": 60,
-      "wins": 39,
+      "total_trades": 61,
+      "wins": 40,
       "losses": 21,
-      "win_rate": 65.0,
-      "gross_profit": 614.74,
+      "win_rate": 65.57377049180327,
+      "gross_profit": 625.26,
       "gross_loss": -689.98,
-      "profit_factor": 0.89,
-      "avg_hold_minutes": 1760.8,
-      "total_pnl": -75.24
+      "profit_factor": 0.91,
+      "avg_hold_minutes": 1797.1,
+      "total_pnl": -64.72
     },
     {
       "bot": "SILVERSMITH",
@@ -2666,6 +2674,6 @@
       "total_pnl": -467.34
     }
   ],
-  "fleet_total_pnl": -718.22,
-  "fleet_total_trades": 632
+  "fleet_total_pnl": -706.46,
+  "fleet_total_trades": 634
 }
