@@ -1,5 +1,25 @@
 [
   {
+    "bot": "OLIVIA",
+    "brand": "Olivia Trading",
+    "instrument_name": "Crude Oil",
+    "symbol_display": "WTI / USD",
+    "side": "SHORT",
+    "pnl_pct": 0.13,
+    "pnl_usd": 1.24,
+    "exit_time": "2026-12-07T07:54:43.312038Z"
+  },
+  {
+    "bot": "RUSSELL",
+    "brand": "Russell Trading",
+    "instrument_name": "Russell 2000",
+    "symbol_display": "US2000",
+    "side": "SHORT",
+    "pnl_pct": 0.41,
+    "pnl_usd": 10.52,
+    "exit_time": "2026-12-07T07:45:31.509976Z"
+  },
+  {
     "bot": "SILVERSMITH",
     "brand": "Silversmith Trading",
     "instrument_name": "Silver",
@@ -178,25 +198,5 @@
     "pnl_pct": 0.23,
     "pnl_usd": 2.27,
     "exit_time": "2026-12-03T08:28:36.189084Z"
-  },
-  {
-    "bot": "SILVERSMITH",
-    "brand": "Silversmith Trading",
-    "instrument_name": "Silver",
-    "symbol_display": "XAG / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.65,
-    "pnl_usd": -4.2,
-    "exit_time": "2026-12-03T06:39:39.789509Z"
-  },
-  {
-    "bot": "OLIVIA",
-    "brand": "Olivia Trading",
-    "instrument_name": "Crude Oil",
-    "symbol_display": "WTI / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.08,
-    "pnl_usd": -0.75,
-    "exit_time": "2026-12-03T01:00:45.036863Z"
   }
 ]
