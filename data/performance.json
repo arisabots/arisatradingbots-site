@@ -2547,6 +2547,10 @@
     {
       "time": "2026-12-11T15:55:43.253087Z",
       "cumulative_pnl": -570.53
+    },
+    {
+      "time": "2026-12-11T16:30:30.545693Z",
+      "cumulative_pnl": -576.55
     }
   ],
   "bots": [
@@ -2645,15 +2649,15 @@
       "brand": "Spencer Trading",
       "instrument_name": "S&P 500",
       "symbol_display": "SPX500",
-      "total_trades": 59,
+      "total_trades": 60,
       "wins": 41,
-      "losses": 18,
-      "win_rate": 69.49152542372882,
+      "losses": 19,
+      "win_rate": 68.33333333333333,
       "gross_profit": 164.5,
-      "gross_loss": -167.0,
-      "profit_factor": 0.99,
-      "avg_hold_minutes": 2140.2,
-      "total_pnl": -2.5
+      "gross_loss": -173.03,
+      "profit_factor": 0.95,
+      "avg_hold_minutes": 2110.8,
+      "total_pnl": -8.53
     },
     {
       "bot": "SPIKE",
@@ -2686,6 +2690,6 @@
       "total_pnl": -493.09
     }
   ],
-  "fleet_total_pnl": -570.53,
-  "fleet_total_trades": 637
+  "fleet_total_pnl": -576.55,
+  "fleet_total_trades": 638
 }
