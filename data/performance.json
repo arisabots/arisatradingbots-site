@@ -2535,6 +2535,10 @@
     {
       "time": "2026-12-10T18:03:57.563688Z",
       "cumulative_pnl": -580.47
+    },
+    {
+      "time": "2026-12-11T01:09:19.426772Z",
+      "cumulative_pnl": -579.91
     }
   ],
   "bots": [
@@ -2603,15 +2607,15 @@
       "brand": "Silversmith Trading",
       "instrument_name": "Silver",
       "symbol_display": "XAG / USD",
-      "total_trades": 82,
-      "wins": 52,
+      "total_trades": 83,
+      "wins": 53,
       "losses": 30,
-      "win_rate": 63.41463414634146,
-      "gross_profit": 118.13,
+      "win_rate": 63.85542168674698,
+      "gross_profit": 118.69,
       "gross_loss": -141.41,
       "profit_factor": 0.84,
-      "avg_hold_minutes": 126.0,
-      "total_pnl": -23.28
+      "avg_hold_minutes": 124.6,
+      "total_pnl": -22.72
     },
     {
       "bot": "SOLOMON",
@@ -2674,6 +2678,6 @@
       "total_pnl": -467.34
     }
   ],
-  "fleet_total_pnl": -580.47,
-  "fleet_total_trades": 634
+  "fleet_total_pnl": -579.91,
+  "fleet_total_trades": 635
 }
