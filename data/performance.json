@@ -2535,6 +2535,14 @@
     {
       "time": "2026-12-11T07:32:31.397527Z",
       "cumulative_pnl": -570.51
+    },
+    {
+      "time": "2026-12-11T08:31:56.227636Z",
+      "cumulative_pnl": -596.25
+    },
+    {
+      "time": "2026-12-11T08:36:01.792885Z",
+      "cumulative_pnl": -590.64
     }
   ],
   "bots": [
@@ -2558,15 +2566,15 @@
       "brand": "Nazim Trading",
       "instrument_name": "Nasdaq 100",
       "symbol_display": "NAS100",
-      "total_trades": 89,
-      "wins": 46,
+      "total_trades": 90,
+      "wins": 47,
       "losses": 43,
-      "win_rate": 51.68539325842697,
-      "gross_profit": 442.22,
+      "win_rate": 52.22222222222223,
+      "gross_profit": 447.83,
       "gross_loss": -502.24,
-      "profit_factor": 0.88,
-      "avg_hold_minutes": 17.7,
-      "total_pnl": -60.02
+      "profit_factor": 0.89,
+      "avg_hold_minutes": 20.9,
+      "total_pnl": -54.41
     },
     {
       "bot": "OLIVIA",
@@ -2663,17 +2671,17 @@
       "brand": "Sweetpea Trading",
       "instrument_name": "Sugar",
       "symbol_display": "SUGAR",
-      "total_trades": 69,
+      "total_trades": 70,
       "wins": 34,
-      "losses": 35,
-      "win_rate": 49.275362318840585,
+      "losses": 36,
+      "win_rate": 48.57142857142857,
       "gross_profit": 488.69,
-      "gross_loss": -956.04,
-      "profit_factor": 0.51,
-      "avg_hold_minutes": 348.4,
-      "total_pnl": -467.34
+      "gross_loss": -981.78,
+      "profit_factor": 0.5,
+      "avg_hold_minutes": 358.0,
+      "total_pnl": -493.09
     }
   ],
-  "fleet_total_pnl": -570.51,
-  "fleet_total_trades": 634
+  "fleet_total_pnl": -590.64,
+  "fleet_total_trades": 636
 }
