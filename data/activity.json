@@ -1,5 +1,15 @@
 [
   {
+    "bot": "SWEETPEA",
+    "brand": "Sweetpea Trading",
+    "instrument_name": "Sugar",
+    "symbol_display": "SUGAR",
+    "side": "LONG",
+    "pnl_pct": -0.93,
+    "pnl_usd": -24.25,
+    "exit_time": "2026-12-14T16:15:52.182963Z"
+  },
+  {
     "bot": "AURIKA",
     "brand": "Aurika Trading",
     "instrument_name": "Gold",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.22,
     "pnl_usd": 2.18,
     "exit_time": "2026-12-10T13:57:29.875443Z"
-  },
-  {
-    "bot": "SILVERSMITH",
-    "brand": "Silversmith Trading",
-    "instrument_name": "Silver",
-    "symbol_display": "XAG / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.67,
-    "pnl_usd": -4.35,
-    "exit_time": "2026-12-10T13:30:03.976724Z"
   }
 ]
