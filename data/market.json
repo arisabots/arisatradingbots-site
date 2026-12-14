@@ -14,14 +14,14 @@
     }
   },
   "crypto": {
-    "mcap_usd": 1733691597691.7668,
-    "btc_dominance": 55.13090121230284,
-    "mcap_change_24h": -4.819628281181245,
-    "btc_price_usd": 47606.0,
-    "btc_change_24h": -0.014933843586434127
+    "mcap_usd": 1746123057339.9392,
+    "btc_dominance": 55.210295183781476,
+    "mcap_change_24h": -3.761038856036334,
+    "btc_price_usd": 47875.0,
+    "btc_change_24h": 0.29710691953953555
   },
   "fear_greed": {
-    "value": 7,
+    "value": 6,
     "classification": "Extreme Fear"
   },
   "fed_funds_rate": 3.88
