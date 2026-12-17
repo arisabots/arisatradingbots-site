@@ -9,16 +9,16 @@
       "pct_change": 1.48
     },
     "S&P500": {
-      "price": 6893.46,
-      "pct_change": -1.3
+      "price": 6974.08,
+      "pct_change": -0.15
     }
   },
   "crypto": {
-    "mcap_usd": 1676463619984.9841,
-    "btc_dominance": 53.36431496773686,
-    "mcap_change_24h": -2.7372901110855037,
-    "btc_price_usd": 44525.0,
-    "btc_change_24h": -0.18775528843036876
+    "mcap_usd": 1701878270586.1636,
+    "btc_dominance": 53.59818077735687,
+    "mcap_change_24h": -1.7186042146157872,
+    "btc_price_usd": 44921.0,
+    "btc_change_24h": 0.8620863354676107
   },
   "fear_greed": {
     "value": 8,
