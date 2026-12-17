@@ -7,14 +7,18 @@
     "Nasdaq": {
       "price": 24420.18,
       "pct_change": 4.14
+    },
+    "S&P500": {
+      "price": 7196.6,
+      "pct_change": 3.19
     }
   },
   "crypto": {
-    "mcap_usd": 1724568070594.7073,
-    "btc_dominance": 53.30808510368633,
-    "mcap_change_24h": 1.0096698036693086,
-    "btc_price_usd": 45753.0,
-    "btc_change_24h": 4.3987474465662855
+    "mcap_usd": 1710766866005.7395,
+    "btc_dominance": 53.21373530118731,
+    "mcap_change_24h": 0.2723416766216607,
+    "btc_price_usd": 45324.0,
+    "btc_change_24h": 2.817831069045993
   },
   "fear_greed": {
     "value": 8,
