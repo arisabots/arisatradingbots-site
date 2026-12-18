@@ -1,5 +1,15 @@
 [
   {
+    "bot": "AURIKA",
+    "brand": "Aurika Trading",
+    "instrument_name": "Gold",
+    "symbol_display": "XAU / USD",
+    "side": "SHORT",
+    "pnl_pct": -0.14,
+    "pnl_usd": -5.01,
+    "exit_time": "2026-12-18T14:30:59.416263Z"
+  },
+  {
     "bot": "SILVERSMITH",
     "brand": "Silversmith Trading",
     "instrument_name": "Silver",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.09,
     "pnl_usd": 0.56,
     "exit_time": "2026-12-11T01:09:19.426772Z"
-  },
-  {
-    "bot": "OLIVIA",
-    "brand": "Olivia Trading",
-    "instrument_name": "Crude Oil",
-    "symbol_display": "WTI / USD",
-    "side": "SHORT",
-    "pnl_pct": 0.11,
-    "pnl_usd": 1.12,
-    "exit_time": "2026-12-10T18:03:57.563688Z"
   }
 ]
