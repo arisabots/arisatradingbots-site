@@ -1,5 +1,25 @@
 [
   {
+    "bot": "SPIKE",
+    "brand": "Spike Trading",
+    "instrument_name": "Dow Jones",
+    "symbol_display": "US30",
+    "side": "SHORT",
+    "pnl_pct": -1.51,
+    "pnl_usd": -22.27,
+    "exit_time": "2026-12-18T15:21:35.839592Z"
+  },
+  {
+    "bot": "OLIVIA",
+    "brand": "Olivia Trading",
+    "instrument_name": "Crude Oil",
+    "symbol_display": "WTI / USD",
+    "side": "SHORT",
+    "pnl_pct": -0.83,
+    "pnl_usd": -8.12,
+    "exit_time": "2026-12-18T15:16:09.767193Z"
+  },
+  {
     "bot": "AURIKA",
     "brand": "Aurika Trading",
     "instrument_name": "Gold",
@@ -178,25 +198,5 @@
     "pnl_pct": -0.98,
     "pnl_usd": -25.75,
     "exit_time": "2026-12-11T08:31:56.227636Z"
-  },
-  {
-    "bot": "SILVERSMITH",
-    "brand": "Silversmith Trading",
-    "instrument_name": "Silver",
-    "symbol_display": "XAG / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.64,
-    "pnl_usd": -4.17,
-    "exit_time": "2026-12-11T07:32:31.397527Z"
-  },
-  {
-    "bot": "SILVERSMITH",
-    "brand": "Silversmith Trading",
-    "instrument_name": "Silver",
-    "symbol_display": "XAG / USD",
-    "side": "SHORT",
-    "pnl_pct": 0.09,
-    "pnl_usd": 0.56,
-    "exit_time": "2026-12-11T01:09:19.426772Z"
   }
 ]
