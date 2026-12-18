@@ -2563,6 +2563,14 @@
     {
       "time": "2026-12-18T14:30:59.416263Z",
       "cumulative_pnl": -649.43
+    },
+    {
+      "time": "2026-12-18T15:16:09.767193Z",
+      "cumulative_pnl": -657.55
+    },
+    {
+      "time": "2026-12-18T15:21:35.839592Z",
+      "cumulative_pnl": -679.82
     }
   ],
   "bots": [
@@ -2601,15 +2609,15 @@
       "brand": "Olivia Trading",
       "instrument_name": "Crude Oil",
       "symbol_display": "WTI / USD",
-      "total_trades": 89,
+      "total_trades": 90,
       "wins": 66,
-      "losses": 23,
-      "win_rate": 74.15730337078652,
+      "losses": 24,
+      "win_rate": 73.33333333333333,
       "gross_profit": 223.25,
-      "gross_loss": -163.06,
-      "profit_factor": 1.37,
-      "avg_hold_minutes": 76.7,
-      "total_pnl": 60.19
+      "gross_loss": -171.18,
+      "profit_factor": 1.3,
+      "avg_hold_minutes": 77.0,
+      "total_pnl": 52.07
     },
     {
       "bot": "RUSSELL",
@@ -2676,15 +2684,15 @@
       "brand": "Spike Trading",
       "instrument_name": "Dow Jones",
       "symbol_display": "US30",
-      "total_trades": 50,
+      "total_trades": 51,
       "wins": 40,
-      "losses": 10,
-      "win_rate": 80.0,
+      "losses": 11,
+      "win_rate": 78.43137254901961,
       "gross_profit": 393.36,
-      "gross_loss": -302.15,
-      "profit_factor": 1.3,
-      "avg_hold_minutes": 2547.1,
-      "total_pnl": 91.21
+      "gross_loss": -324.41,
+      "profit_factor": 1.21,
+      "avg_hold_minutes": 2597.1,
+      "total_pnl": 68.95
     },
     {
       "bot": "SWEETPEA",
@@ -2702,6 +2710,6 @@
       "total_pnl": -517.34
     }
   ],
-  "fleet_total_pnl": -649.43,
-  "fleet_total_trades": 641
+  "fleet_total_pnl": -679.82,
+  "fleet_total_trades": 643
 }
