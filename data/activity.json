@@ -1,5 +1,25 @@
 [
   {
+    "bot": "SWEETPEA",
+    "brand": "Sweetpea Trading",
+    "instrument_name": "Sugar",
+    "symbol_display": "SUGAR",
+    "side": "LONG",
+    "pnl_pct": -0.93,
+    "pnl_usd": -24.08,
+    "exit_time": "2026-12-21T13:15:19.472587Z"
+  },
+  {
+    "bot": "AURIKA",
+    "brand": "Aurika Trading",
+    "instrument_name": "Gold",
+    "symbol_display": "XAU / USD",
+    "side": "SHORT",
+    "pnl_pct": -0.16,
+    "pnl_usd": -5.96,
+    "exit_time": "2026-12-21T13:13:08.848586Z"
+  },
+  {
     "bot": "RUSSELL",
     "brand": "Russell Trading",
     "instrument_name": "Russell 2000",
@@ -178,25 +198,5 @@
     "pnl_pct": 0.27,
     "pnl_usd": 4.0,
     "exit_time": "2026-12-11T10:08:02.853730Z"
-  },
-  {
-    "bot": "OLIVIA",
-    "brand": "Olivia Trading",
-    "instrument_name": "Crude Oil",
-    "symbol_display": "WTI / USD",
-    "side": "SHORT",
-    "pnl_pct": 0.28,
-    "pnl_usd": 2.68,
-    "exit_time": "2026-12-11T09:54:39.428349Z"
-  },
-  {
-    "bot": "NAZIM",
-    "brand": "Nazim Trading",
-    "instrument_name": "Nasdaq 100",
-    "symbol_display": "NAS100",
-    "side": "SHORT",
-    "pnl_pct": 0.43,
-    "pnl_usd": 5.61,
-    "exit_time": "2026-12-11T08:36:01.792885Z"
   }
 ]
