@@ -1,24 +1,24 @@
 {
   "indices": {
     "Dow": {
-      "price": 49755.85,
-      "pct_change": 0.37
+      "price": 49750.58,
+      "pct_change": 0.35
     },
     "Nasdaq": {
-      "price": 24960.97,
-      "pct_change": 0.29
+      "price": 24949.81,
+      "pct_change": 0.25
     },
     "S&P500": {
-      "price": 7339.0,
-      "pct_change": 0.52
+      "price": 7334.93,
+      "pct_change": 0.46
     }
   },
   "crypto": {
-    "mcap_usd": 1698154993751.1042,
-    "btc_dominance": 52.90465503071573,
-    "mcap_change_24h": -4.58263733560266,
-    "btc_price_usd": 44856.0,
-    "btc_change_24h": -4.334910286561206
+    "mcap_usd": 1702853617132.8389,
+    "btc_dominance": 52.92166188379737,
+    "mcap_change_24h": -4.797198804002965,
+    "btc_price_usd": 44796.0,
+    "btc_change_24h": -4.3782647685408485
   },
   "fear_greed": {
     "value": 14,
