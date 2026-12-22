@@ -1,5 +1,35 @@
 [
   {
+    "bot": "RUSSELL",
+    "brand": "Russell Trading",
+    "instrument_name": "Russell 2000",
+    "symbol_display": "US2000",
+    "side": "SHORT",
+    "pnl_pct": 0.23,
+    "pnl_usd": 5.98,
+    "exit_time": "2026-12-22T15:15:54.767425Z"
+  },
+  {
+    "bot": "SOLOMON",
+    "brand": "Solomon Trading",
+    "instrument_name": "Soybean",
+    "symbol_display": "SOYBN",
+    "side": "LONG",
+    "pnl_pct": 1.38,
+    "pnl_usd": 35.42,
+    "exit_time": "2026-12-22T15:06:38.535847Z"
+  },
+  {
+    "bot": "SILVERSMITH",
+    "brand": "Silversmith Trading",
+    "instrument_name": "Silver",
+    "symbol_display": "XAG / USD",
+    "side": "SHORT",
+    "pnl_pct": 0.0,
+    "pnl_usd": 0.01,
+    "exit_time": "2026-12-22T14:56:56.271356Z"
+  },
+  {
     "bot": "OLIVIA",
     "brand": "Olivia Trading",
     "instrument_name": "Crude Oil",
@@ -168,35 +198,5 @@
     "pnl_pct": 0.71,
     "pnl_usd": 18.33,
     "exit_time": "2026-12-15T07:12:16.180330Z"
-  },
-  {
-    "bot": "SOLOMON",
-    "brand": "Solomon Trading",
-    "instrument_name": "Soybean",
-    "symbol_display": "SOYBN",
-    "side": "LONG",
-    "pnl_pct": -1.88,
-    "pnl_usd": -49.28,
-    "exit_time": "2026-12-15T02:33:38.328903Z"
-  },
-  {
-    "bot": "SPIKE",
-    "brand": "Spike Trading",
-    "instrument_name": "Dow Jones",
-    "symbol_display": "US30",
-    "side": "SHORT",
-    "pnl_pct": 0.39,
-    "pnl_usd": 5.72,
-    "exit_time": "2026-12-14T18:34:44.552473Z"
-  },
-  {
-    "bot": "SWEETPEA",
-    "brand": "Sweetpea Trading",
-    "instrument_name": "Sugar",
-    "symbol_display": "SUGAR",
-    "side": "LONG",
-    "pnl_pct": -0.93,
-    "pnl_usd": -24.25,
-    "exit_time": "2026-12-14T16:15:52.182963Z"
   }
 ]
