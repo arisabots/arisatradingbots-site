@@ -1,5 +1,15 @@
 [
   {
+    "bot": "SILVERSMITH",
+    "brand": "Silversmith Trading",
+    "instrument_name": "Silver",
+    "symbol_display": "XAG / USD",
+    "side": "SHORT",
+    "pnl_pct": 0.11,
+    "pnl_usd": 0.68,
+    "exit_time": "2026-12-22T23:56:08.694225Z"
+  },
+  {
     "bot": "RUSSELL",
     "brand": "Russell Trading",
     "instrument_name": "Russell 2000",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.1,
     "pnl_usd": 0.67,
     "exit_time": "2026-12-15T08:18:56.125905Z"
-  },
-  {
-    "bot": "RUSSELL",
-    "brand": "Russell Trading",
-    "instrument_name": "Russell 2000",
-    "symbol_display": "US2000",
-    "side": "SHORT",
-    "pnl_pct": 0.71,
-    "pnl_usd": 18.33,
-    "exit_time": "2026-12-15T07:12:16.180330Z"
   }
 ]
