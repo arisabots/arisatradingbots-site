@@ -2587,6 +2587,10 @@
     {
       "time": "2026-12-23T15:08:14.843288Z",
       "cumulative_pnl": -659.3
+    },
+    {
+      "time": "2026-12-23T22:00:09.009572Z",
+      "cumulative_pnl": -681.87
     }
   ],
   "bots": [
@@ -2700,15 +2704,15 @@
       "brand": "Spike Trading",
       "instrument_name": "Dow Jones",
       "symbol_display": "US30",
-      "total_trades": 51,
+      "total_trades": 52,
       "wins": 40,
-      "losses": 11,
-      "win_rate": 78.43137254901961,
+      "losses": 12,
+      "win_rate": 76.92307692307693,
       "gross_profit": 393.36,
-      "gross_loss": -324.41,
-      "profit_factor": 1.21,
-      "avg_hold_minutes": 2597.1,
-      "total_pnl": 68.95
+      "gross_loss": -346.98,
+      "profit_factor": 1.13,
+      "avg_hold_minutes": 2693.2,
+      "total_pnl": 46.38
     },
     {
       "bot": "SWEETPEA",
@@ -2726,6 +2730,6 @@
       "total_pnl": -511.77
     }
   ],
-  "fleet_total_pnl": -659.3,
-  "fleet_total_trades": 647
+  "fleet_total_pnl": -681.87,
+  "fleet_total_trades": 648
 }
