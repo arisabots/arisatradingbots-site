@@ -2591,6 +2591,10 @@
     {
       "time": "2026-12-23T22:00:09.009572Z",
       "cumulative_pnl": -681.87
+    },
+    {
+      "time": "2026-12-24T03:18:10.551787Z",
+      "cumulative_pnl": -680.51
     }
   ],
   "bots": [
@@ -2629,15 +2633,15 @@
       "brand": "Olivia Trading",
       "instrument_name": "Crude Oil",
       "symbol_display": "WTI / USD",
-      "total_trades": 90,
-      "wins": 65,
+      "total_trades": 91,
+      "wins": 66,
       "losses": 25,
-      "win_rate": 72.22222222222221,
-      "gross_profit": 222.08,
+      "win_rate": 72.52747252747253,
+      "gross_profit": 223.44,
       "gross_loss": -187.44,
-      "profit_factor": 1.18,
-      "avg_hold_minutes": 78.9,
-      "total_pnl": 34.64
+      "profit_factor": 1.19,
+      "avg_hold_minutes": 83.2,
+      "total_pnl": 36.0
     },
     {
       "bot": "RUSSELL",
@@ -2730,6 +2734,6 @@
       "total_pnl": -511.77
     }
   ],
-  "fleet_total_pnl": -681.87,
-  "fleet_total_trades": 648
+  "fleet_total_pnl": -680.51,
+  "fleet_total_trades": 649
 }
