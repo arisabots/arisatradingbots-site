@@ -1,5 +1,15 @@
 [
   {
+    "bot": "RUSSELL",
+    "brand": "Russell Trading",
+    "instrument_name": "Russell 2000",
+    "symbol_display": "US2000",
+    "side": "SHORT",
+    "pnl_pct": -1.21,
+    "pnl_usd": -31.17,
+    "exit_time": "2026-12-24T15:07:03.904747Z"
+  },
+  {
     "bot": "SWEETPEA",
     "brand": "Sweetpea Trading",
     "instrument_name": "Sugar",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.14,
     "pnl_usd": 0.88,
     "exit_time": "2026-12-21T19:11:22.209729Z"
-  },
-  {
-    "bot": "SWEETPEA",
-    "brand": "Sweetpea Trading",
-    "instrument_name": "Sugar",
-    "symbol_display": "SUGAR",
-    "side": "LONG",
-    "pnl_pct": -0.93,
-    "pnl_usd": -24.08,
-    "exit_time": "2026-12-21T13:15:19.472587Z"
   }
 ]
