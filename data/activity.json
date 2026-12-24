@@ -1,5 +1,15 @@
 [
   {
+    "bot": "OLIVIA",
+    "brand": "Olivia Trading",
+    "instrument_name": "Crude Oil",
+    "symbol_display": "WTI / USD",
+    "side": "SHORT",
+    "pnl_pct": 0.14,
+    "pnl_usd": 1.36,
+    "exit_time": "2026-12-24T03:18:10.551787Z"
+  },
+  {
     "bot": "SPIKE",
     "brand": "Spike Trading",
     "instrument_name": "Dow Jones",
@@ -188,15 +198,5 @@
     "pnl_pct": -1.51,
     "pnl_usd": -22.27,
     "exit_time": "2026-12-18T15:21:35.839592Z"
-  },
-  {
-    "bot": "OLIVIA",
-    "brand": "Olivia Trading",
-    "instrument_name": "Crude Oil",
-    "symbol_display": "WTI / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.83,
-    "pnl_usd": -8.12,
-    "exit_time": "2026-12-18T15:16:09.767193Z"
   }
 ]
