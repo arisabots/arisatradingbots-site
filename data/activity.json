@@ -1,5 +1,15 @@
 [
   {
+    "bot": "SWEETPEA",
+    "brand": "Sweetpea Trading",
+    "instrument_name": "Sugar",
+    "symbol_display": "SUGAR",
+    "side": "LONG",
+    "pnl_pct": -0.96,
+    "pnl_usd": -24.7,
+    "exit_time": "2026-12-28T13:19:52.919240Z"
+  },
+  {
     "bot": "OLIVIA",
     "brand": "Olivia Trading",
     "instrument_name": "Crude Oil",
@@ -188,15 +198,5 @@
     "pnl_pct": -0.14,
     "pnl_usd": -5.17,
     "exit_time": "2026-12-22T13:20:25.472371Z"
-  },
-  {
-    "bot": "OLIVIA",
-    "brand": "Olivia Trading",
-    "instrument_name": "Crude Oil",
-    "symbol_display": "WTI / USD",
-    "side": "SHORT",
-    "pnl_pct": -0.82,
-    "pnl_usd": -8.24,
-    "exit_time": "2026-12-22T12:59:51.820913Z"
   }
 ]
