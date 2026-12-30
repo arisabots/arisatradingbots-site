@@ -5,6 +5,16 @@
     "instrument_name": "Silver",
     "symbol_display": "XAG / USD",
     "side": "SHORT",
+    "pnl_pct": 0.16,
+    "pnl_usd": 0.97,
+    "exit_time": "2026-12-30T14:37:34.124954Z"
+  },
+  {
+    "bot": "SILVERSMITH",
+    "brand": "Silversmith Trading",
+    "instrument_name": "Silver",
+    "symbol_display": "XAG / USD",
+    "side": "SHORT",
     "pnl_pct": 0.37,
     "pnl_usd": 2.37,
     "exit_time": "2026-12-29T13:47:25.271988Z"
@@ -188,15 +198,5 @@
     "pnl_pct": 0.23,
     "pnl_usd": 5.98,
     "exit_time": "2026-12-22T15:15:54.767425Z"
-  },
-  {
-    "bot": "SOLOMON",
-    "brand": "Solomon Trading",
-    "instrument_name": "Soybean",
-    "symbol_display": "SOYBN",
-    "side": "LONG",
-    "pnl_pct": 1.38,
-    "pnl_usd": 35.42,
-    "exit_time": "2026-12-22T15:06:38.535847Z"
   }
 ]
