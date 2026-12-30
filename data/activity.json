@@ -1,5 +1,15 @@
 [
   {
+    "bot": "NAZIM",
+    "brand": "Nazim Trading",
+    "instrument_name": "Nasdaq 100",
+    "symbol_display": "NAS100",
+    "side": "SHORT",
+    "pnl_pct": 0.8,
+    "pnl_usd": 11.11,
+    "exit_time": "2026-12-30T20:53:22.493195Z"
+  },
+  {
     "bot": "SILVERSMITH",
     "brand": "Silversmith Trading",
     "instrument_name": "Silver",
@@ -188,15 +198,5 @@
     "pnl_pct": 0.11,
     "pnl_usd": 0.68,
     "exit_time": "2026-12-22T23:56:08.694225Z"
-  },
-  {
-    "bot": "RUSSELL",
-    "brand": "Russell Trading",
-    "instrument_name": "Russell 2000",
-    "symbol_display": "US2000",
-    "side": "SHORT",
-    "pnl_pct": 0.23,
-    "pnl_usd": 5.98,
-    "exit_time": "2026-12-22T15:15:54.767425Z"
   }
 ]
