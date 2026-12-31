@@ -2599,6 +2599,10 @@
     {
       "time": "2026-12-31T15:00:22.950737Z",
       "cumulative_pnl": -772.88
+    },
+    {
+      "time": "2026-12-31T16:02:55.334441Z",
+      "cumulative_pnl": -767.08
     }
   ],
   "bots": [
@@ -2727,17 +2731,17 @@
       "brand": "Sweetpea Trading",
       "instrument_name": "Sugar",
       "symbol_display": "SUGAR",
-      "total_trades": 75,
-      "wins": 35,
+      "total_trades": 76,
+      "wins": 36,
       "losses": 40,
-      "win_rate": 46.666666666666664,
-      "gross_profit": 518.34,
+      "win_rate": 47.368421052631575,
+      "gross_profit": 524.14,
       "gross_loss": -1079.05,
-      "profit_factor": 0.48,
-      "avg_hold_minutes": 412.5,
-      "total_pnl": -560.7
+      "profit_factor": 0.49,
+      "avg_hold_minutes": 407.7,
+      "total_pnl": -554.9
     }
   ],
-  "fleet_total_pnl": -772.88,
-  "fleet_total_trades": 650
+  "fleet_total_pnl": -767.08,
+  "fleet_total_trades": 651
 }
